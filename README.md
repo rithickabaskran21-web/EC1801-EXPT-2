@@ -121,6 +121,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1600" height="900" alt="exp 2 digital  2026-12-02 at 4 05 04 PM" src="https://github.com/user-attachments/assets/93120d80-8585-418b-9e34-306c927dc105" />
 
 
  
